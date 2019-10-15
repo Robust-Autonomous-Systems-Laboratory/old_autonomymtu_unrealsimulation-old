@@ -1,0 +1,4 @@
+
+[submodule "Husky_KRC/Plugins/ROSIntegration"]
+	path = Husky_KRC/Plugins/ROSIntegration
+	url = git@bitbucket.org:prometheusborealis/ROSIntegration.git
